@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Funnel Sans', sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#cabecalho {
+    background-color: #000;
+    margin-bottom: 30px;
+}
+
+#cabecalho #logo {
+    width: 30px;
+}
+
+#cabecalho #menu ul {
+    display: flex;
+    list-style: none;
+}
+
+#cabecalho #menu a {
+    background-color: #000;
+    color: #FFF;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+    transition: all 0.3s linear;
+}
+
+#cabecalho #menu a:hover {
+    background-color: #999;
+}
+
+#cabecalho #menu .submenu {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    border-radius: 0%;
+}
+
+#cabecalho #menu li:hover .submenu {
+    display: block;
+}
+
+#cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 40%;
+    align-items: center;
+}
+
+.titulo {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#historia img {
+    float: left;
+    width: 400px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+
+#historia p {
+    text-align: AUTO;
+    margin-bottom: 15px;
+}
+
+#rodape{
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+    color: #FFF;
+    font-size: 12px;
+    margin-top: 50px;
+}
+
+#galeria img{
+    display: block;
+    width: 100%;
+    transition: 0.2;
+
+}
+#galeria{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#galeria img:hover{
+    transform: scale(1.1);
+}
